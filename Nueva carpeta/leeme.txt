@@ -1,0 +1,10 @@
+en postman tambien funciona sin autetinficacion,
+igual puedes probrar desde app spring boot, pero necesitras hacer cambios en el propierties de mysql a localhost
+
+docker-compose build
+docker-compose up
+
+si deseas levantarlo en segundo plano (modo detached):
+
+
+docker-compose up -d
